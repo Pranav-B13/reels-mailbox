@@ -1,0 +1,9 @@
+# Videos are plain binary files. Don't track them with Git LFS: LFS files
+# aren't served from raw or Pages URLs, so Instagram couldn't fetch them.
+*.mp4 binary
+*.mov binary
+*.MP4 binary
+*.MOV binary
+
+# Captions
+*.txt text eol=lf
